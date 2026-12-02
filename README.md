@@ -383,8 +383,7 @@ reported as `INPUT_TOO_LARGE` without echoing the oversized content.
 without loading the whole file into memory. This tool checks URL strings, not
 the safety of fetching remote resources.
 
-<!-- eztoolgo-voluntary-support:start -->
-## Support development
 
-If this tool saves you time, you can [buy me a coffee](https://buymeacoffee.com/eztoolgo). Voluntary support does not unlock features or purchase service access.
-<!-- eztoolgo-voluntary-support:end -->
+## Optional support
+
+[Support EZTOOLGO on Buy Me a Coffee](https://buymeacoffee.com/eztoolgo). All free features remain available.
